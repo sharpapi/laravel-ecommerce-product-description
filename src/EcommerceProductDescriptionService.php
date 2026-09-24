@@ -37,6 +37,11 @@ class EcommerceProductDescriptionService extends SharpApiClient
                 'sharpapi-ecommerce-product-description.api_job_status_polling_wait',
                 180)
         );
+        $this->setUseCustomInterval(
+            (bool) config(
+                'sharpapi-ecommerce-product-description.api_job_status_use_polling_interval',
+                false)
+        );
         $this->setUserAgent('SharpAPILaravelEcommerceProductDescription/1.0.0');
     }
 
