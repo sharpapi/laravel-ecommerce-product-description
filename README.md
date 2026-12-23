@@ -113,6 +113,20 @@ Select `sharpapi/laravel-ecommerce-product-description` when Boost lists the pac
 
 ---
 
+## Links
+
+Learn more about the [Product Description Generator API](https://sharpapi.com/en/catalog/ai/e-commerce/product-description-generator) on SharpAPI.com.
+
+Related APIs on SharpAPI.com:
+
+- [Product Categorization API](https://sharpapi.com/en/catalog/ai/e-commerce/product-categorization)
+- [Product Review Sentiment Checker API](https://sharpapi.com/en/catalog/ai/e-commerce/product-review-sentiment-checker)
+- [SEO & Social Media Tags Generator API](https://sharpapi.com/en/catalog/ai/seo/seo-social-media-tags-generator)
+
+SharpAPI is a product of [A2Z WEB PTE. LTD.](https://a2zweb.co/).
+
+---
+
 ## Changelog
 
 Please see [CHANGELOG](CHANGELOG.md) for a detailed list of changes.
